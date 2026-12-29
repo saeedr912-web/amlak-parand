@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://amlak-parand.com/sitemap.xml
